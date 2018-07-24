@@ -1,0 +1,1 @@
+Have been wanting to be a developer for a long time. This is the time. Maybe some of you might be able to give me some ideas and help me out. It'll be deeply appreciated.
